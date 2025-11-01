@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Simplest Working Calculator </title>
+  <link rel="stylesheet" href="App.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Simplest Working Calculator</h2>
+    <input type="text" id="input1" placeholder="Enter first number" />
+    <input type="text" id="input2" placeholder="Enter second number" />
+    <div class="button-row">
+      <button onclick="calculate('add')">add</button>
+      <button onclick="calculate('subtract')">subtract</button>
+      <button onclick="calculate('multiply')">multiply</button>
+      <button onclick="calculate('divide')">divide</button>
+    </div>
+    <div class="button-row">
+      <button onclick="resetInputs()" class="reset">reset input</button>
+      <button onclick="resetResult()" class="reset">reset result</button>
+    </div>
+    <h3 id="result">Result: </h3>
+  </div>
+
+  <script src="App.js"></script>
+</body>
+</html>
